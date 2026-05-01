@@ -1,0 +1,8 @@
+{
+  "name": "Mobile App",
+  "description": "A high-performance interactive mobile application with integrated mapping, precision timing, and communication services.",
+  "requestFramePermissions": [
+    "location"
+  ],
+  "majorCapabilities": []
+}
